@@ -1,65 +1,123 @@
-import Image from "next/image";
+import Link from "next/link";
+import { redirect } from "next/navigation";
+import { ShieldCheck, Lock } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Separator } from "@/components/ui/separator";
+import LogoIcon from "./components/LogoIcon";
+import MeshPattern from "./components/MeshPattern";
+import LoginForm from "./components/LoginForm";
+import { createClient } from "@/lib/supabase/server";
+import BusinessSelector from "./components/BusinessSelector";
 
-export default function Home() {
+export default async function RootPage() {
+  const supabase = await createClient();
+  const { data: { user } } = await supabase.auth.getUser();
+
+  if (user) {
+    const { data: applications } = await supabase
+      .from("businesses_applications")
+      .select("*")
+      .eq("user_id", user.id)
+      .order("created_at", { ascending: false });
+
+    const apps = applications ?? [];
+
+    // Show Business Selector if user has at least one submitted or approved application
+    const hasApplicationOnFile = apps.some(
+      (a) => a.is_submitted || a.is_approved === true
+    );
+
+    if (hasApplicationOnFile) {
+      return <BusinessSelector user={user} applications={apps} />;
+    }
+
+    // Otherwise redirect to apply flow
+    redirect("/apply?step=1");
+  }
+
+  // Unauthenticated users see the login page
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="flex min-h-screen">
+      {/* Brand Panel */}
+      <div className="relative hidden w-[640px] shrink-0 items-center justify-center bg-gradient-to-br from-brand via-brand-light to-brand-sage lg:flex">
+        <MeshPattern />
+        <div className="relative z-10 flex flex-col items-center gap-10 px-16 py-20">
+          <div className="flex flex-col items-center gap-8">
+            <LogoIcon />
+            <h1 className="font-display text-5xl font-bold tracking-tight text-white" style={{ letterSpacing: "-0.5px" }}>
+              impeccabyte
+            </h1>
+            <p className="text-base tracking-wide text-white/80">
+              Financial technology for growing businesses
+            </p>
+          </div>
+          <Separator className="w-[60px] bg-white/[.27]" />
+          <div className="flex items-center gap-8">
+            <div className="flex items-center gap-2">
+              <ShieldCheck className="h-4 w-4 text-white/60" />
+              <span className="text-xs font-medium text-white/60">
+                Bank-level security
+              </span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Lock className="h-4 w-4 text-white/60" />
+              <span className="text-xs font-medium text-white/60">
+                256-bit encryption
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Form Panel */}
+      <div className="flex flex-1 items-center justify-center bg-surface px-6 py-16 lg:px-20 lg:py-16">
+        <div className="flex w-full max-w-[400px] flex-col items-center gap-8">
+          {/* Mobile Logo */}
+          <div className="flex flex-col items-center gap-4 lg:hidden">
+            <LogoIcon />
+            <h1 className="font-display text-3xl font-bold tracking-tight text-brand">
+              impeccabyte
+            </h1>
+          </div>
+
+          {/* Header */}
+          <div className="flex w-full flex-col items-center gap-3">
+            <span className="text-[11px] font-semibold tracking-[3px] text-brand-light">
+              WELCOME BACK
+            </span>
+            <h2 className="text-[28px] font-light text-text-primary">
+              Sign in to your account
+            </h2>
+            <p className="w-full text-center text-sm leading-[1.6] text-text-muted">
+              Enter your email address and we&apos;ll send you a secure magic
+              link to sign in — no password needed.
+            </p>
+          </div>
+
+          <LoginForm />
+
+          {/* Divider */}
+          <div className="flex w-full items-center gap-4">
+            <Separator className="flex-1 bg-divider" />
+            <span className="text-xs font-medium text-text-placeholder">
+              New here?
+            </span>
+            <Separator className="flex-1 bg-divider" />
+          </div>
+
+          <Button
+            variant="outline"
+            className="h-10 w-full rounded-md border-field-border bg-white text-sm font-medium text-brand hover:bg-gray-50 hover:text-brand"
+            asChild
+          >
+            <Link href="/register">Get Started</Link>
+          </Button>
+
+          <p className="w-full text-center text-xs leading-[1.5] text-text-placeholder">
+            By continuing, you agree to our Terms of Service and Privacy Policy.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </div>
     </div>
   );
 }

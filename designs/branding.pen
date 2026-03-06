@@ -1,0 +1,5007 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "xB0gs",
+      "x": -504,
+      "y": 210,
+      "name": "Brand Style Guide",
+      "width": 1200,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Y5t3B",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 480,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 160,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#5C6B5E",
+                "position": 0
+              },
+              {
+                "color": "#7D8E7F",
+                "position": 0.5
+              },
+              {
+                "color": "#8B9A7B",
+                "position": 1
+              }
+            ]
+          },
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            80,
+            80,
+            60,
+            80
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "HwuOJ",
+              "name": "headerTop",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "JDggs",
+                  "name": "headerLabel",
+                  "fill": "#FFFFFFAA",
+                  "content": "BRAND STYLE GUIDE",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "text",
+                  "id": "R1RhE",
+                  "name": "headerYear",
+                  "fill": "#FFFFFFAA",
+                  "content": "2026",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "500",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "g26cE",
+              "name": "heroCenter",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "AYFcm",
+                  "name": "Hero Icon v2",
+                  "width": 80,
+                  "height": 80,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 145,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#4F6050",
+                        "position": 0
+                      },
+                      {
+                        "color": "#6E806F",
+                        "position": 0.4
+                      },
+                      {
+                        "color": "#8B9A7B",
+                        "position": 0.85
+                      },
+                      {
+                        "color": "#A3B095",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 18,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "lbXEx",
+                      "x": 24,
+                      "y": 25,
+                      "name": "Card Back",
+                      "opacity": 0.4,
+                      "rotation": 8,
+                      "fill": "#FFFFFF",
+                      "width": 39,
+                      "height": 26
+                    },
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "8T30e",
+                      "x": 15,
+                      "y": 33,
+                      "name": "Card Front",
+                      "rotation": -3.0000000000000004,
+                      "fill": "#FFFFFF",
+                      "width": 39,
+                      "height": 26
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TraGJ",
+                      "x": 19,
+                      "y": 46,
+                      "name": "Gold Line",
+                      "rotation": -3.0000000000000004,
+                      "width": 14,
+                      "height": 2,
+                      "fill": "$brand-accent-warm",
+                      "cornerRadius": 1
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "0lW9a",
+                      "x": 51,
+                      "y": 25,
+                      "name": "Dot",
+                      "fill": "$brand-accent-warm",
+                      "width": 5,
+                      "height": 5
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zXyKT",
+                      "x": 20,
+                      "y": 50,
+                      "name": "Content Line",
+                      "opacity": 0.7,
+                      "rotation": -3.0000000000000004,
+                      "width": 9,
+                      "height": 2,
+                      "fill": "$brand-sage-light",
+                      "cornerRadius": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jlHTI",
+                  "name": "heroName",
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rN9uI",
+                      "name": "hnText",
+                      "fill": "#FFFFFF",
+                      "content": "impeccabyte",
+                      "fontFamily": "Nunito",
+                      "fontSize": 48,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "bFiXO",
+                  "name": "heroTagline",
+                  "fill": "#FFFFFFCC",
+                  "content": "Official Brand Identity Guidelines",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Ic3pM",
+              "name": "headerLine",
+              "width": 60,
+              "height": 2,
+              "fill": "#FFFFFF44"
+            },
+            {
+              "type": "text",
+              "id": "zZDQ8",
+              "name": "headerMission",
+              "fill": "#FFFFFF99",
+              "textGrowth": "fixed-width",
+              "width": 500,
+              "content": "Accessible financial technology for small and mid-sized businesses",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 14
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "3Cj3e",
+          "name": "Brand Essence",
+          "width": "fill_container",
+          "fill": "#FAFAF7",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            64,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "ARfcH",
+              "name": "essenceLabel",
+              "fill": "#7D8E7F",
+              "content": "BRAND ESSENCE",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "600",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "XAf9m",
+              "name": "essenceTitle",
+              "fill": "#2D3131",
+              "content": "Professional. Friendly. Accessible.",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "300",
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "frame",
+              "id": "8rVBm",
+              "name": "essenceLine",
+              "width": 40,
+              "height": 2,
+              "fill": "#7D8E7F"
+            },
+            {
+              "type": "text",
+              "id": "lJTa3",
+              "name": "essenceDesc",
+              "fill": "#5C6B5E",
+              "textGrowth": "fixed-width",
+              "width": 700,
+              "content": "Impeccabyte exists to make business banking, merchant services, and payroll administration simple and accessible for small and mid-sized businesses. Our brand reflects the confidence of enterprise-grade financial technology with the warmth and approachability that our customers deserve.",
+              "lineHeight": 1.7,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 16
+            },
+            {
+              "type": "frame",
+              "id": "76MGe",
+              "name": "pillarsRow",
+              "width": "fill_container",
+              "gap": 32,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rr5rM",
+                  "name": "pillar1",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    32,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "wdZT3",
+                      "name": "p1Icon",
+                      "width": 32,
+                      "height": 32,
+                      "iconFontName": "shield-check",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7D8E7F"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jbWji",
+                      "name": "p1Title",
+                      "fill": "#2D3131",
+                      "content": "Trustworthy",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vobqQ",
+                      "name": "p1Desc",
+                      "fill": "#8A8F8A",
+                      "textGrowth": "fixed-width",
+                      "width": 240,
+                      "content": "Enterprise-grade security and reliability that businesses can depend on for their most critical financial operations.",
+                      "lineHeight": 1.6,
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8hyUC",
+                  "name": "pillar2",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    32,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "UQ4NA",
+                      "name": "p2Icon",
+                      "width": 32,
+                      "height": 32,
+                      "iconFontName": "hand-heart",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7D8E7F"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Bjiyi",
+                      "name": "p2Title",
+                      "fill": "#2D3131",
+                      "content": "Approachable",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "2nBP1",
+                      "name": "p2Desc",
+                      "fill": "#8A8F8A",
+                      "textGrowth": "fixed-width",
+                      "width": 240,
+                      "content": "Warm, human-centered design that makes complex financial tools feel simple and inviting for every business owner.",
+                      "lineHeight": 1.6,
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "6QUZg",
+                  "name": "pillar3",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    32,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "UC5RD",
+                      "name": "p3Icon",
+                      "width": 32,
+                      "height": 32,
+                      "iconFontName": "sparkles",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7D8E7F"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rlGUu",
+                      "name": "p3Title",
+                      "fill": "#2D3131",
+                      "content": "Empowering",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "6sIgI",
+                      "name": "p3Desc",
+                      "fill": "#8A8F8A",
+                      "textGrowth": "fixed-width",
+                      "width": 240,
+                      "content": "Tools that help small businesses grow with confidence, putting sophisticated financial infrastructure within everyone's reach.",
+                      "lineHeight": 1.6,
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "yI7Va",
+          "name": "Color Palette",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "lTbRF",
+              "name": "colorHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "f8HGU",
+                  "name": "colorLabel",
+                  "fill": "#7D8E7F",
+                  "content": "COLOR PALETTE",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "text",
+                  "id": "dCGt1",
+                  "name": "colorTitle",
+                  "fill": "#2D3131",
+                  "content": "Brand Colors",
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "text",
+                  "id": "MYzKp",
+                  "name": "colorDesc",
+                  "fill": "#8A8F8A",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "Our color system is rooted in natural sage greens and warm earth tones, reflecting both the trustworthiness of financial services and the organic approachability of our brand.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 14
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "Yl0bV",
+              "name": "primaryLabel",
+              "fill": "#2D3131",
+              "content": "Primary Palette",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "kenVJ",
+              "name": "primaryRow",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "y2nVE",
+                  "name": "swatch1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qWna1",
+                      "name": "s1Color",
+                      "width": "fill_container",
+                      "height": 120,
+                      "fill": "#5C6B5E",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "y4rew",
+                      "name": "s1Info",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "9GquG",
+                          "name": "s1Name",
+                          "fill": "#2D3131",
+                          "content": "Sage Dark",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "2tSq5",
+                          "name": "s1Hex",
+                          "fill": "#8A8F8A",
+                          "content": "#5C6B5E",
+                          "fontFamily": "Inter",
+                          "fontSize": 12
+                        },
+                        {
+                          "type": "text",
+                          "id": "y2yrp",
+                          "name": "s1Use",
+                          "fill": "#B8A99A",
+                          "content": "Primary brand color",
+                          "fontFamily": "Inter",
+                          "fontSize": 11
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Kjx6y",
+                  "name": "swatch2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "d9eCO",
+                      "name": "s2Color",
+                      "width": "fill_container",
+                      "height": 120,
+                      "fill": "#7D8E7F",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IUKnf",
+                      "name": "s2Info",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GynWG",
+                          "name": "s2Name",
+                          "fill": "#2D3131",
+                          "content": "Sage",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "j2cwn",
+                          "name": "s2Hex",
+                          "fill": "#8A8F8A",
+                          "content": "#7D8E7F",
+                          "fontFamily": "Inter",
+                          "fontSize": 12
+                        },
+                        {
+                          "type": "text",
+                          "id": "5qCWA",
+                          "name": "s2Use",
+                          "fill": "#B8A99A",
+                          "content": "Core brand identity",
+                          "fontFamily": "Inter",
+                          "fontSize": 11
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZxAxM",
+                  "name": "swatch3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "9L6JS",
+                      "name": "s3Color",
+                      "width": "fill_container",
+                      "height": 120,
+                      "fill": "#8B9A7B",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "2jZZV",
+                      "name": "s3Info",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jjV71",
+                          "name": "s3Name",
+                          "fill": "#2D3131",
+                          "content": "Olive",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "6WgP5",
+                          "name": "s3Hex",
+                          "fill": "#8A8F8A",
+                          "content": "#8B9A7B",
+                          "fontFamily": "Inter",
+                          "fontSize": 12
+                        },
+                        {
+                          "type": "text",
+                          "id": "GLveO",
+                          "name": "s3Use",
+                          "fill": "#B8A99A",
+                          "content": "Accent & highlight",
+                          "fontFamily": "Inter",
+                          "fontSize": 11
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DgiKl",
+                  "name": "swatch4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FRZsP",
+                      "name": "s4Color",
+                      "width": "fill_container",
+                      "height": 120,
+                      "fill": "#A8B5AA",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "I97k8",
+                      "name": "s4Info",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8b7sV",
+                          "name": "s4Name",
+                          "fill": "#2D3131",
+                          "content": "Sage Light",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "2SZib",
+                          "name": "s4Hex",
+                          "fill": "#8A8F8A",
+                          "content": "#A8B5AA",
+                          "fontFamily": "Inter",
+                          "fontSize": 12
+                        },
+                        {
+                          "type": "text",
+                          "id": "wp6Is",
+                          "name": "s4Use",
+                          "fill": "#B8A99A",
+                          "content": "Backgrounds & hover",
+                          "fontFamily": "Inter",
+                          "fontSize": 11
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "wHFxJ",
+              "name": "secLabel",
+              "fill": "#2D3131",
+              "content": "Supporting & Neutral Palette",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "eXZZh",
+              "name": "secRow",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "7rynu",
+                  "name": "sw5",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "aGE1t",
+                      "name": "sw5c",
+                      "width": "fill_container",
+                      "height": 90,
+                      "fill": "#2D3131",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ABtTh",
+                      "name": "sw5i",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Xoac9",
+                          "name": "sw5n",
+                          "fill": "#2D3131",
+                          "content": "Charcoal",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "07dnZ",
+                          "name": "sw5h",
+                          "fill": "#8A8F8A",
+                          "content": "#2D3131",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lap3W",
+                          "name": "sw5u",
+                          "fill": "#B8A99A",
+                          "content": "Headings & primary text",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wPtKd",
+                  "name": "sw6",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "8jY1A",
+                      "name": "sw6c",
+                      "width": "fill_container",
+                      "height": 90,
+                      "fill": "#B8A99A",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Rw4gb",
+                      "name": "sw6i",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "VHnSp",
+                          "name": "sw6n",
+                          "fill": "#2D3131",
+                          "content": "Warm Gray",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "0C6fj",
+                          "name": "sw6h",
+                          "fill": "#8A8F8A",
+                          "content": "#B8A99A",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "EPT4R",
+                          "name": "sw6u",
+                          "fill": "#B8A99A",
+                          "content": "Warm accent & borders",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "7ftbX",
+                  "name": "sw7",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nDj9T",
+                      "name": "sw7c",
+                      "width": "fill_container",
+                      "height": 90,
+                      "fill": "#C4A882",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "C5HOU",
+                      "name": "sw7i",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HLykO",
+                          "name": "sw7n",
+                          "fill": "#2D3131",
+                          "content": "Gold",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zhLCa",
+                          "name": "sw7h",
+                          "fill": "#8A8F8A",
+                          "content": "#C4A882",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "873Nn",
+                          "name": "sw7u",
+                          "fill": "#B8A99A",
+                          "content": "Premium & highlight",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "fndeq",
+              "name": "bgLabel",
+              "fill": "#2D3131",
+              "content": "Backgrounds & Surfaces",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "i7hYX",
+              "name": "bgRow",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ITnXW",
+                  "name": "bg1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PoXaO",
+                      "name": "bg1c",
+                      "width": "fill_container",
+                      "height": 90,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#DDD8D0"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "2Nt7k",
+                      "name": "bg1i",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qX5sE",
+                          "name": "bg1n",
+                          "fill": "#2D3131",
+                          "content": "White",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "VhkGu",
+                          "name": "bg1h",
+                          "fill": "#8A8F8A",
+                          "content": "#FFFFFF",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "i2ylV",
+                          "name": "bg1u",
+                          "fill": "#B8A99A",
+                          "content": "Cards & primary surfaces",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "2UooX",
+                  "name": "bg2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nxoE4",
+                      "name": "bg2c",
+                      "width": "fill_container",
+                      "height": 90,
+                      "fill": "#F5F2ED",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#DDD8D0"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xwhnH",
+                      "name": "bg2i",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PbWxj",
+                          "name": "bg2n",
+                          "fill": "#2D3131",
+                          "content": "Cream",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "s4624",
+                          "name": "bg2h",
+                          "fill": "#8A8F8A",
+                          "content": "#F5F2ED",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "29YWf",
+                          "name": "bg2u",
+                          "fill": "#B8A99A",
+                          "content": "Page backgrounds",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IxAAB",
+                  "name": "bg3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BJoPQ",
+                      "name": "bg3c",
+                      "width": "fill_container",
+                      "height": 90,
+                      "fill": "#FAFAF7",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#DDD8D0"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YDsPz",
+                      "name": "bg3i",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "fkV82",
+                          "name": "bg3n",
+                          "fill": "#2D3131",
+                          "content": "Off-White",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "hAU6V",
+                          "name": "bg3h",
+                          "fill": "#8A8F8A",
+                          "content": "#FAFAF7",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "UCZCu",
+                          "name": "bg3u",
+                          "fill": "#B8A99A",
+                          "content": "Alternating sections",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pntNG",
+                  "name": "bg4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RoSqK",
+                      "name": "bg4c",
+                      "width": "fill_container",
+                      "height": 90,
+                      "fill": "#DDD8D0",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "urGaw",
+                      "name": "bg4i",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nJHNu",
+                          "name": "bg4n",
+                          "fill": "#2D3131",
+                          "content": "Border",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "B9lMF",
+                          "name": "bg4h",
+                          "fill": "#8A8F8A",
+                          "content": "#DDD8D0",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gOMq8",
+                          "name": "bg4u",
+                          "fill": "#B8A99A",
+                          "content": "Dividers & borders",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "5J5O6",
+          "name": "Typography",
+          "width": "fill_container",
+          "fill": "#FAFAF7",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "E7i4p",
+              "name": "typoHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "g2JMx",
+                  "name": "typoLabel",
+                  "fill": "#7D8E7F",
+                  "content": "TYPOGRAPHY",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "text",
+                  "id": "9Ap1o",
+                  "name": "typoTitle",
+                  "fill": "#2D3131",
+                  "content": "Type System",
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "text",
+                  "id": "gufRN",
+                  "name": "typoDesc",
+                  "fill": "#8A8F8A",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "Our typography centers on the warm, rounded Nunito typeface for the wordmark and the clean Inter for all interface and body copy. The wordmark features a custom lowercase \"i\" with a gold accent dot that creates a distinctive brand signature across all sizes.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 14
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "5ORAs",
+              "name": "typoContent",
+              "width": "fill_container",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RbXY9",
+                  "name": "typoLeft",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pamU4",
+                      "name": "primaryFont",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "b6QKf",
+                          "name": "pfLabel",
+                          "fill": "#7D8E7F",
+                          "content": "PRIMARY TYPEFACE",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "UM2OC",
+                          "name": "pfName",
+                          "fill": "#2D3131",
+                          "content": "Inter",
+                          "fontFamily": "Inter",
+                          "fontSize": 48,
+                          "fontWeight": "300",
+                          "letterSpacing": -1
+                        },
+                        {
+                          "type": "text",
+                          "id": "2sb0w",
+                          "name": "pfDesc",
+                          "fill": "#8A8F8A",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Clean, modern sans-serif used across all digital interfaces, marketing materials, and business communications. Selected for its exceptional readability and professional warmth.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 13
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lH0Mt",
+                      "name": "scaleSec",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ZG6YP",
+                          "name": "scaleLabel",
+                          "fill": "#7D8E7F",
+                          "content": "TYPE SCALE",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "frame",
+                          "id": "b0bfq",
+                          "name": "h1Row",
+                          "width": "fill_container",
+                          "stroke": {
+                            "thickness": {
+                              "bottom": 1
+                            },
+                            "fill": "#DDD8D0"
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            0,
+                            0,
+                            16,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bHVpD",
+                              "name": "h1Sample",
+                              "fill": "#2D3131",
+                              "content": "Display Heading",
+                              "fontFamily": "Inter",
+                              "fontSize": 36,
+                              "fontWeight": "300",
+                              "letterSpacing": -0.5
+                            },
+                            {
+                              "type": "text",
+                              "id": "n9ScG",
+                              "name": "h1Spec",
+                              "fill": "#8A8F8A",
+                              "content": "Inter Light / 36px / -0.5 tracking",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "arAPP",
+                          "name": "h2Row",
+                          "width": "fill_container",
+                          "stroke": {
+                            "thickness": {
+                              "bottom": 1
+                            },
+                            "fill": "#DDD8D0"
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            0,
+                            0,
+                            16,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KU9d9",
+                              "name": "h2Sample",
+                              "fill": "#2D3131",
+                              "content": "Section Heading",
+                              "fontFamily": "Inter",
+                              "fontSize": 28,
+                              "fontWeight": "300"
+                            },
+                            {
+                              "type": "text",
+                              "id": "1aRUU",
+                              "name": "h2Spec",
+                              "fill": "#8A8F8A",
+                              "content": "Inter Light / 28px / 0 tracking",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "63CFa",
+                          "name": "h3Row",
+                          "width": "fill_container",
+                          "stroke": {
+                            "thickness": {
+                              "bottom": 1
+                            },
+                            "fill": "#DDD8D0"
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            0,
+                            0,
+                            16,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lyaCU",
+                              "name": "h3Sample",
+                              "fill": "#2D3131",
+                              "content": "Subsection Title",
+                              "fontFamily": "Inter",
+                              "fontSize": 20,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "q3WiV",
+                              "name": "h3Spec",
+                              "fill": "#8A8F8A",
+                              "content": "Inter Semibold / 20px / 0 tracking",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HyPFw",
+                          "name": "h4Row",
+                          "width": "fill_container",
+                          "stroke": {
+                            "thickness": {
+                              "bottom": 1
+                            },
+                            "fill": "#DDD8D0"
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            0,
+                            0,
+                            16,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "hca1f",
+                              "name": "h4Sample",
+                              "fill": "#5C6B5E",
+                              "content": "Body Text — The quick brown fox jumps over the lazy dog.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 16
+                            },
+                            {
+                              "type": "text",
+                              "id": "i9Ss7",
+                              "name": "h4Spec",
+                              "fill": "#8A8F8A",
+                              "content": "Inter Regular / 16px / 1.6 line height",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rZBsS",
+                          "name": "h5Row",
+                          "width": "fill_container",
+                          "stroke": {
+                            "thickness": {
+                              "bottom": 1
+                            },
+                            "fill": "#DDD8D0"
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            0,
+                            0,
+                            16,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "5ay6M",
+                              "name": "h5Sample",
+                              "fill": "#8A8F8A",
+                              "content": "Caption & Small Text",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "CDKuA",
+                              "name": "h5Spec",
+                              "fill": "#B8A99A",
+                              "content": "Inter Medium / 12px / 0 tracking",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VCY7t",
+                          "name": "h6Row",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Q7xL5",
+                              "name": "h6Sample",
+                              "fill": "#7D8E7F",
+                              "content": "LABEL & OVERLINE",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600",
+                              "letterSpacing": 3
+                            },
+                            {
+                              "type": "text",
+                              "id": "z0HGa",
+                              "name": "h6Spec",
+                              "fill": "#B8A99A",
+                              "content": "Inter Semibold / 11px / 3px tracking / Uppercase",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HRbts",
+                  "name": "typoRight",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "B4vR9",
+                      "name": "weightSec",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ceRpQ",
+                          "name": "wLabel",
+                          "fill": "#7D8E7F",
+                          "content": "FONT WEIGHTS",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rIvC1",
+                          "name": "w1",
+                          "width": "fill_container",
+                          "stroke": {
+                            "thickness": {
+                              "bottom": 1
+                            },
+                            "fill": "#DDD8D0"
+                          },
+                          "padding": [
+                            12,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dq0sB",
+                              "name": "w1n",
+                              "fill": "#2D3131",
+                              "content": "Light",
+                              "fontFamily": "Inter",
+                              "fontSize": 20,
+                              "fontWeight": "300"
+                            },
+                            {
+                              "type": "text",
+                              "id": "dXMp1",
+                              "name": "w1v",
+                              "fill": "#8A8F8A",
+                              "content": "300",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WbJYu",
+                          "name": "w2",
+                          "width": "fill_container",
+                          "stroke": {
+                            "thickness": {
+                              "bottom": 1
+                            },
+                            "fill": "#DDD8D0"
+                          },
+                          "padding": [
+                            12,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "0VDQ4",
+                              "name": "w2n",
+                              "fill": "#2D3131",
+                              "content": "Regular",
+                              "fontFamily": "Inter",
+                              "fontSize": 20
+                            },
+                            {
+                              "type": "text",
+                              "id": "XwgYG",
+                              "name": "w2v",
+                              "fill": "#8A8F8A",
+                              "content": "400",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OiC9K",
+                          "name": "w3",
+                          "width": "fill_container",
+                          "stroke": {
+                            "thickness": {
+                              "bottom": 1
+                            },
+                            "fill": "#DDD8D0"
+                          },
+                          "padding": [
+                            12,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "CUaut",
+                              "name": "w3n",
+                              "fill": "#2D3131",
+                              "content": "Medium",
+                              "fontFamily": "Inter",
+                              "fontSize": 20,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "j3w4r",
+                              "name": "w3v",
+                              "fill": "#8A8F8A",
+                              "content": "500",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "7ENx0",
+                          "name": "w4",
+                          "width": "fill_container",
+                          "stroke": {
+                            "thickness": {
+                              "bottom": 1
+                            },
+                            "fill": "#DDD8D0"
+                          },
+                          "padding": [
+                            12,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "iOIky",
+                              "name": "w4n",
+                              "fill": "#2D3131",
+                              "content": "Semibold",
+                              "fontFamily": "Inter",
+                              "fontSize": 20,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "hHBbe",
+                              "name": "w4v",
+                              "fill": "#8A8F8A",
+                              "content": "600",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "QupGj",
+                          "name": "w5",
+                          "width": "fill_container",
+                          "padding": [
+                            12,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JtOBz",
+                              "name": "w5n",
+                              "fill": "#2D3131",
+                              "content": "Bold",
+                              "fontFamily": "Inter",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "9rysB",
+                              "name": "w5v",
+                              "fill": "#8A8F8A",
+                              "content": "700",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qeoad",
+                      "name": "usageSec",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#DDD8D0"
+                      },
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "IlC8h",
+                          "name": "usageLabel",
+                          "fill": "#7D8E7F",
+                          "content": "USAGE GUIDELINES",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jx9ye",
+                          "name": "rule1",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "MT1gd",
+                              "name": "r1icon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "check",
+                              "iconFontFamily": "lucide",
+                              "fill": "#4A7C59"
+                            },
+                            {
+                              "type": "text",
+                              "id": "C8V3X",
+                              "name": "r1text",
+                              "fill": "#5C6B5E",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Use Inter for all body copy, UI elements, and marketing communications",
+                              "lineHeight": 1.5,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zfJYn",
+                          "name": "rule2",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "wbApN",
+                              "name": "r2icon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "check",
+                              "iconFontFamily": "lucide",
+                              "fill": "#4A7C59"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ez7hO",
+                              "name": "r2text",
+                              "fill": "#5C6B5E",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Reserve the custom gold-dotted \"i\" exclusively for the Impeccabyte wordmark — never recreate it in body text",
+                              "lineHeight": 1.5,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VM6Mv",
+                          "name": "rule3",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "4fvU7",
+                              "name": "r3icon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "check",
+                              "iconFontFamily": "lucide",
+                              "fill": "#4A7C59"
+                            },
+                            {
+                              "type": "text",
+                              "id": "IfAVG",
+                              "name": "r3text",
+                              "fill": "#5C6B5E",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Use Light (300) for display headings, Regular (400) for body, and Semibold (600) for emphasis and labels",
+                              "lineHeight": 1.5,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "4Vb67",
+                          "name": "rule4",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "025sC",
+                              "name": "r4icon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "check",
+                              "iconFontFamily": "lucide",
+                              "fill": "#4A7C59"
+                            },
+                            {
+                              "type": "text",
+                              "id": "p88AB",
+                              "name": "r4text",
+                              "fill": "#5C6B5E",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Minimum body text size is 14px for digital and 10pt for print to ensure readability",
+                              "lineHeight": 1.5,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uxxus",
+                          "name": "rule5",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "uELem",
+                              "name": "r5icon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "x",
+                              "iconFontFamily": "lucide",
+                              "fill": "#C4635A"
+                            },
+                            {
+                              "type": "text",
+                              "id": "kLVyt",
+                              "name": "r5text",
+                              "fill": "#5C6B5E",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Never use decorative or display fonts in place of Inter for interface elements",
+                              "lineHeight": 1.5,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "d9OD4",
+          "name": "Brand Voice",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "iUAM9",
+              "name": "voiceHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "OTP9t",
+                  "name": "voiceLabel",
+                  "fill": "#7D8E7F",
+                  "content": "BRAND VOICE & TONE",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "text",
+                  "id": "Bglkh",
+                  "name": "voiceTitle",
+                  "fill": "#2D3131",
+                  "content": "How We Communicate",
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "text",
+                  "id": "XCrCu",
+                  "name": "voiceDesc",
+                  "fill": "#8A8F8A",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "Impeccabyte speaks with the confidence of a trusted financial partner and the warmth of a knowledgeable friend. We simplify complexity without being condescending, and we celebrate our customers' ambitions.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 14
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "otk2O",
+              "name": "toneGrid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "2HkRD",
+                  "name": "tone1",
+                  "width": "fill_container",
+                  "fill": "#FAFAF7",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "JkC6L",
+                      "name": "t1icon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "smile",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7D8E7F"
+                    },
+                    {
+                      "type": "text",
+                      "id": "GghGV",
+                      "name": "t1title",
+                      "fill": "#2D3131",
+                      "content": "Friendly",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RrehV",
+                      "name": "t1desc",
+                      "fill": "#8A8F8A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "We greet every interaction with genuine warmth. Our language is conversational, never cold or robotic. We use \"you\" and \"we\" to create connection.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vjmmy",
+                      "name": "t1ex",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yeknB",
+                          "name": "t1exl",
+                          "fill": "#7D8E7F",
+                          "content": "Example",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "8O3G1",
+                          "name": "t1ext",
+                          "fill": "#5C6B5E",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "&quot;Welcome to smarter business banking. We're glad you're here.&quot;",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mXJGD",
+                  "name": "tone2",
+                  "width": "fill_container",
+                  "fill": "#FAFAF7",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "uS0Bq",
+                      "name": "t2icon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "lightbulb",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7D8E7F"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YHjLT",
+                      "name": "t2title",
+                      "fill": "#2D3131",
+                      "content": "Clear",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "66lbN",
+                      "name": "t2desc",
+                      "fill": "#8A8F8A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Financial services can be complex, but our communication never is. We explain concepts simply, avoid jargon, and guide users step by step.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IDqQr",
+                      "name": "t2ex",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GmmN3",
+                          "name": "t2exl",
+                          "fill": "#7D8E7F",
+                          "content": "Example",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "8pB1v",
+                          "name": "t2ext",
+                          "fill": "#5C6B5E",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "&quot;Set up payroll in three simple steps — we'll walk you through each one.&quot;",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rxnkC",
+                  "name": "tone3",
+                  "width": "fill_container",
+                  "fill": "#FAFAF7",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "z2H56",
+                      "name": "t3icon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "shield",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7D8E7F"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ApibL",
+                      "name": "t3title",
+                      "fill": "#2D3131",
+                      "content": "Confident",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PpCfT",
+                      "name": "t3desc",
+                      "fill": "#8A8F8A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "We stand behind our products with authority. Our tone is assured and knowledgeable without being arrogant. We earn trust through competence.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jJ5c4",
+                      "name": "t3ex",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "EePUH",
+                          "name": "t3exl",
+                          "fill": "#7D8E7F",
+                          "content": "Example",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "PAFMK",
+                          "name": "t3ext",
+                          "fill": "#5C6B5E",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "&quot;Your funds are protected with bank-grade encryption and FDIC insurance.&quot;",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "TTTjM",
+                  "name": "tone4",
+                  "width": "fill_container",
+                  "fill": "#FAFAF7",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "P34Da",
+                      "name": "t4icon",
+                      "width": 28,
+                      "height": 28,
+                      "iconFontName": "rocket",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7D8E7F"
+                    },
+                    {
+                      "type": "text",
+                      "id": "a0HMN",
+                      "name": "t4title",
+                      "fill": "#2D3131",
+                      "content": "Empowering",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "C3cpU",
+                      "name": "t4desc",
+                      "fill": "#8A8F8A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "We put business owners in the driver's seat. Our messaging emphasizes capability, growth, and independence. We celebrate their success.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AyRYB",
+                      "name": "t4ex",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yFLcx",
+                          "name": "t4exl",
+                          "fill": "#7D8E7F",
+                          "content": "Example",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "AoCRt",
+                          "name": "t4ext",
+                          "fill": "#5C6B5E",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "&quot;Take control of your payroll — run it on your schedule, your way.&quot;",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TwuTl",
+              "name": "dosDonts",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "DsyOa",
+                  "name": "dosCol",
+                  "width": "fill_container",
+                  "fill": "#F0F5F1",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zxRFO",
+                      "name": "dosTitle",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "GW8zg",
+                          "name": "dosIcon",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "circle-check",
+                          "iconFontFamily": "lucide",
+                          "fill": "#4A7C59"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ubfGT",
+                          "name": "dosText",
+                          "fill": "#4A7C59",
+                          "content": "We Say",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "rn2b4",
+                      "name": "do1",
+                      "fill": "#5C6B5E",
+                      "content": "\"Your business deserves better banking.\"",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jMWJI",
+                      "name": "do2",
+                      "fill": "#5C6B5E",
+                      "content": "\"Getting started is easy — let's do this together.\"",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ImXHX",
+                      "name": "do3",
+                      "fill": "#5C6B5E",
+                      "content": "\"We handle the complexity so you can focus on growth.\"",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BaSgN",
+                      "name": "do4",
+                      "fill": "#5C6B5E",
+                      "content": "\"Accept payments anywhere, anytime.\"",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HtnW1",
+                  "name": "dontsCol",
+                  "width": "fill_container",
+                  "fill": "#FDF5F3",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "UhU73",
+                      "name": "dontsTitle",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "1gzbz",
+                          "name": "dontsIcon",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "circle-x",
+                          "iconFontFamily": "lucide",
+                          "fill": "#C4635A"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cJTmJ",
+                          "name": "dontsText",
+                          "fill": "#C4635A",
+                          "content": "We Don't Say",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "g38LZ",
+                      "name": "dont1",
+                      "fill": "#8A8F8A",
+                      "content": "\"Our proprietary algorithmic banking infrastructure...\"",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "5zfUc",
+                      "name": "dont2",
+                      "fill": "#8A8F8A",
+                      "content": "\"Simply leverage our omnichannel solutions...\"",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "fvhc3",
+                      "name": "dont3",
+                      "fill": "#8A8F8A",
+                      "content": "\"Pursuant to regulatory compliance frameworks...\"",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yvtVO",
+                      "name": "dont4",
+                      "fill": "#8A8F8A",
+                      "content": "\"Utilize our fintech stack to optimize throughput.\"",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "672ch",
+          "name": "Logo Usage",
+          "width": "fill_container",
+          "fill": "#FAFAF7",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "TXz48",
+              "name": "logoHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "AhQ9V",
+                  "name": "logoLabel",
+                  "fill": "#7D8E7F",
+                  "content": "LOGO USAGE",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "text",
+                  "id": "hGACH",
+                  "name": "logoTitle",
+                  "fill": "#2D3131",
+                  "content": "Logo Guidelines",
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "text",
+                  "id": "C6uyH",
+                  "name": "logoDesc",
+                  "fill": "#8A8F8A",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "Our logo system includes a typographic wordmark with tagline, a standalone icon mark, and a combined lockup. Each variation has specific usage contexts to maintain brand consistency and recognition.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 14
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kqFPD",
+              "name": "logoVariants",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "UxOdw",
+                  "name": "var1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "w4lLv",
+                      "name": "var1preview",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#DDD8D0"
+                      },
+                      "layout": "vertical",
+                      "gap": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "YSTxH",
+                          "name": "nv1Row",
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "4olUL",
+                              "name": "nv1Text",
+                              "fill": "#5C6B5E",
+                              "content": "impeccabyte",
+                              "fontFamily": "Nunito",
+                              "fontSize": 32,
+                              "fontWeight": "700",
+                              "letterSpacing": -0.3
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "oJJin",
+                          "name": "nv1Tag",
+                          "fill": "#8A8F8A",
+                          "content": "FROM LAUNCHED TO LOVED",
+                          "fontFamily": "Inter",
+                          "fontSize": 7,
+                          "fontWeight": "500",
+                          "letterSpacing": 2.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OyTNv",
+                      "name": "var1info",
+                      "width": 328,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bUB8D",
+                          "name": "var1name",
+                          "fill": "#2D3131",
+                          "content": "Primary Wordmark",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "8siCI",
+                          "name": "var1desc",
+                          "fill": "#8A8F8A",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Use as the primary logo on marketing materials, website headers, and documents where space permits.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FOAX1",
+                  "name": "var2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MqUqU",
+                      "name": "var2preview",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#DDD8D0"
+                      },
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "a5hkj",
+                          "name": "Var2 Icon v2",
+                          "width": 72,
+                          "height": 72,
+                          "fill": {
+                            "type": "gradient",
+                            "gradientType": "linear",
+                            "enabled": true,
+                            "rotation": 145,
+                            "size": {
+                              "height": 1
+                            },
+                            "colors": [
+                              {
+                                "color": "#4F6050",
+                                "position": 0
+                              },
+                              {
+                                "color": "#6E806F",
+                                "position": 0.4
+                              },
+                              {
+                                "color": "#8B9A7B",
+                                "position": 0.85
+                              },
+                              {
+                                "color": "#A3B095",
+                                "position": 1
+                              }
+                            ]
+                          },
+                          "cornerRadius": 16,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 4,
+                              "id": "WRzmi",
+                              "x": 22,
+                              "y": 22,
+                              "name": "Card Back",
+                              "opacity": 0.4,
+                              "rotation": 8,
+                              "fill": "#FFFFFF",
+                              "width": 35,
+                              "height": 24
+                            },
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 4,
+                              "id": "vzCrs",
+                              "x": 14,
+                              "y": 29,
+                              "name": "Card Front",
+                              "rotation": -3.0000000000000004,
+                              "fill": "#FFFFFF",
+                              "width": 35,
+                              "height": 24
+                            },
+                            {
+                              "type": "frame",
+                              "id": "hlGvr",
+                              "x": 18,
+                              "y": 42,
+                              "name": "Gold Line",
+                              "rotation": -3.0000000000000004,
+                              "width": 12,
+                              "height": 2,
+                              "fill": "$brand-accent-warm",
+                              "cornerRadius": 1
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "JNtc5",
+                              "x": 46,
+                              "y": 23,
+                              "name": "Dot",
+                              "fill": "$brand-accent-warm",
+                              "width": 5,
+                              "height": 5
+                            },
+                            {
+                              "type": "frame",
+                              "id": "1nF0w",
+                              "x": 18,
+                              "y": 45,
+                              "name": "Content Line",
+                              "opacity": 0.7,
+                              "rotation": -3.0000000000000004,
+                              "width": 8,
+                              "height": 2,
+                              "fill": "$brand-sage-light",
+                              "cornerRadius": 1
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "O4JY3",
+                      "name": "var2info",
+                      "width": 326,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GPwK2",
+                          "name": "var2name",
+                          "fill": "#2D3131",
+                          "content": "Icon Mark",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "e1huw",
+                          "name": "var2desc",
+                          "fill": "#8A8F8A",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Use for app icons, social media avatars, favicons, and compact spaces where the full wordmark won't fit.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "3qSdj",
+                  "name": "var3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "3p2BF",
+                      "name": "var3preview",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#DDD8D0"
+                      },
+                      "gap": 16,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "YLUSb",
+                          "name": "Var3 Icon v2",
+                          "width": 44,
+                          "height": 44,
+                          "fill": {
+                            "type": "gradient",
+                            "gradientType": "linear",
+                            "enabled": true,
+                            "rotation": 145,
+                            "size": {
+                              "height": 1
+                            },
+                            "colors": [
+                              {
+                                "color": "#4F6050",
+                                "position": 0
+                              },
+                              {
+                                "color": "#6E806F",
+                                "position": 0.4
+                              },
+                              {
+                                "color": "#8B9A7B",
+                                "position": 0.85
+                              },
+                              {
+                                "color": "#A3B095",
+                                "position": 1
+                              }
+                            ]
+                          },
+                          "cornerRadius": 10,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "euG0T",
+                              "x": 13,
+                              "y": 14,
+                              "name": "Card Back",
+                              "opacity": 0.4,
+                              "rotation": 8,
+                              "fill": "#FFFFFF",
+                              "width": 21,
+                              "height": 14
+                            },
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 2,
+                              "id": "jX3Ac",
+                              "x": 9,
+                              "y": 18,
+                              "name": "Card Front",
+                              "rotation": -3.0000000000000004,
+                              "fill": "#FFFFFF",
+                              "width": 21,
+                              "height": 14
+                            },
+                            {
+                              "type": "frame",
+                              "id": "AvmLO",
+                              "x": 11,
+                              "y": 25,
+                              "name": "Gold Line",
+                              "rotation": -3.0000000000000004,
+                              "width": 8,
+                              "height": 1,
+                              "fill": "$brand-accent-warm",
+                              "cornerRadius": 1
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "qZw0O",
+                              "x": 28,
+                              "y": 14,
+                              "name": "Dot",
+                              "fill": "$brand-accent-warm",
+                              "width": 3,
+                              "height": 3
+                            },
+                            {
+                              "type": "frame",
+                              "id": "BnUBn",
+                              "x": 11,
+                              "y": 27,
+                              "name": "Content Line",
+                              "opacity": 0.7,
+                              "rotation": -3.0000000000000004,
+                              "width": 5,
+                              "height": 1,
+                              "fill": "$brand-sage-light",
+                              "cornerRadius": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LXSTS",
+                          "name": "nv3TextCol",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "kmvea",
+                              "name": "nv3NameRow",
+                              "alignItems": "end",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "1jVwN",
+                                  "name": "nv3Text",
+                                  "fill": "#5C6B5E",
+                                  "content": "impeccabyte",
+                                  "fontFamily": "Nunito",
+                                  "fontSize": 22,
+                                  "fontWeight": "700",
+                                  "letterSpacing": -0.2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "7datX",
+                              "name": "nv3Tag",
+                              "fill": "#8A8F8A",
+                              "content": "FROM LAUNCHED TO LOVED",
+                              "fontFamily": "Inter",
+                              "fontSize": 5,
+                              "fontWeight": "500",
+                              "letterSpacing": 2
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "o9D7V",
+                      "name": "var3info",
+                      "width": 325,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "fVwLF",
+                          "name": "var3name",
+                          "fill": "#2D3131",
+                          "content": "Combined Lockup",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kkJVg",
+                          "name": "var3desc",
+                          "fill": "#8A8F8A",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Use when both brand recognition and compactness are needed, such as navigation bars and partnerships.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "pOleE",
+              "name": "clearLabel",
+              "fill": "#2D3131",
+              "content": "Clear Space & Placement Rules",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "JbwHm",
+              "name": "clearRow",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RjFun",
+                  "name": "clearCard1",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#DDD8D0"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZJmzw",
+                      "name": "cc1title",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "gqJf5",
+                          "name": "cc1icon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "maximize",
+                          "iconFontFamily": "lucide",
+                          "fill": "#7D8E7F"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ObM1q",
+                          "name": "cc1text",
+                          "fill": "#2D3131",
+                          "content": "Clear Space",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Yt2PX",
+                      "name": "cc1desc",
+                      "fill": "#8A8F8A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Maintain a minimum clear space equal to the height of the icon mark's corner radius on all sides. No other elements, text, or graphics should encroach on this boundary.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BaGag",
+                  "name": "clearCard2",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#DDD8D0"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BQGCr",
+                      "name": "cc2title",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "VHQ00",
+                          "name": "cc2icon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "ruler",
+                          "iconFontFamily": "lucide",
+                          "fill": "#7D8E7F"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gjF0m",
+                          "name": "cc2text",
+                          "fill": "#2D3131",
+                          "content": "Minimum Size",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "ULJsk",
+                      "name": "cc2desc",
+                      "fill": "#8A8F8A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Wordmark: minimum 120px wide (digital) or 1.5 inches (print). Icon mark: minimum 24px (digital) or 0.25 inches (print). Below these sizes, legibility is compromised.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HV1g5",
+                  "name": "clearCard3",
+                  "width": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#DDD8D0"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tvE0e",
+                      "name": "cc3title",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "TLLii",
+                          "name": "cc3icon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "palette",
+                          "iconFontFamily": "lucide",
+                          "fill": "#7D8E7F"
+                        },
+                        {
+                          "type": "text",
+                          "id": "bQLBK",
+                          "name": "cc3text",
+                          "fill": "#2D3131",
+                          "content": "Background Usage",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "6B0GX",
+                      "name": "cc3desc",
+                      "fill": "#8A8F8A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Place the logo on white, cream (#F5F2ED), or light sage backgrounds only. On dark backgrounds, use the white reversed version. Never place on busy imagery without a solid backing.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PzcGo",
+          "name": "Visual Elements",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "5FdVW",
+              "name": "iconHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "bhBsD",
+                  "name": "iconLabel",
+                  "fill": "#7D8E7F",
+                  "content": "VISUAL ELEMENTS",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "text",
+                  "id": "ObSoe",
+                  "name": "iconTitle",
+                  "fill": "#2D3131",
+                  "content": "Iconography & Design Elements",
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "text",
+                  "id": "5yGVH",
+                  "name": "iconDesc",
+                  "fill": "#8A8F8A",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "Consistent visual elements reinforce the Impeccabyte brand across all touchpoints. Our icon style, corner radius system, and spacing rhythm create a cohesive, recognizable experience.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 14
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TBxah",
+              "name": "iconContent",
+              "width": "fill_container",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JEnsy",
+                  "name": "iconLeft",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "SNEjW",
+                      "name": "iconStyleSec",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "N7gYS",
+                          "name": "isLabel",
+                          "fill": "#7D8E7F",
+                          "content": "ICON STYLE",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "PTE2b",
+                          "name": "isDesc",
+                          "fill": "#8A8F8A",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "We use Lucide icons across all products for their clean, consistent stroke-based design. Icons are rendered at 1.5px stroke weight in brand sage (#7D8E7F) or charcoal (#2D3131).",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "3ix86",
+                      "name": "iconGrid",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Y5UYg",
+                          "name": "ig1",
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "#FAFAF7",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "OB6Gc",
+                              "name": "ig1i",
+                              "width": 24,
+                              "height": 24,
+                              "iconFontName": "building-2",
+                              "iconFontFamily": "lucide",
+                              "fill": "#7D8E7F"
+                            },
+                            {
+                              "type": "text",
+                              "id": "BbcYh",
+                              "name": "ig1t",
+                              "fill": "#8A8F8A",
+                              "content": "Banking",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nX4Xr",
+                          "name": "ig2",
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "#FAFAF7",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "K9fky",
+                              "name": "ig2i",
+                              "width": 24,
+                              "height": 24,
+                              "iconFontName": "credit-card",
+                              "iconFontFamily": "lucide",
+                              "fill": "#7D8E7F"
+                            },
+                            {
+                              "type": "text",
+                              "id": "LwC4c",
+                              "name": "ig2t",
+                              "fill": "#8A8F8A",
+                              "content": "Payments",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DBHEG",
+                          "name": "ig3",
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "#FAFAF7",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "jCioV",
+                              "name": "ig3i",
+                              "width": 24,
+                              "height": 24,
+                              "iconFontName": "users",
+                              "iconFontFamily": "lucide",
+                              "fill": "#7D8E7F"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jUflS",
+                              "name": "ig3t",
+                              "fill": "#8A8F8A",
+                              "content": "Payroll",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "1GkzE",
+                          "name": "ig4",
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "#FAFAF7",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "u9tSj",
+                              "name": "ig4i",
+                              "width": 24,
+                              "height": 24,
+                              "iconFontName": "chart-bar",
+                              "iconFontFamily": "lucide",
+                              "fill": "#7D8E7F"
+                            },
+                            {
+                              "type": "text",
+                              "id": "maj67",
+                              "name": "ig4t",
+                              "fill": "#8A8F8A",
+                              "content": "Analytics",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sx3A4",
+                          "name": "ig5",
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "#FAFAF7",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "c86wM",
+                              "name": "ig5i",
+                              "width": 24,
+                              "height": 24,
+                              "iconFontName": "shield-check",
+                              "iconFontFamily": "lucide",
+                              "fill": "#7D8E7F"
+                            },
+                            {
+                              "type": "text",
+                              "id": "bYbkZ",
+                              "name": "ig5t",
+                              "fill": "#8A8F8A",
+                              "content": "Security",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GTCIe",
+                      "name": "iconGrid2",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "63KjG",
+                          "name": "ig6",
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "#FAFAF7",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "C7Qzi",
+                              "name": "ig6i",
+                              "width": 24,
+                              "height": 24,
+                              "iconFontName": "receipt",
+                              "iconFontFamily": "lucide",
+                              "fill": "#7D8E7F"
+                            },
+                            {
+                              "type": "text",
+                              "id": "cpCbx",
+                              "name": "ig6t",
+                              "fill": "#8A8F8A",
+                              "content": "Invoicing",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "f5KoF",
+                          "name": "ig7",
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "#FAFAF7",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "4SDTS",
+                              "name": "ig7i",
+                              "width": 24,
+                              "height": 24,
+                              "iconFontName": "settings",
+                              "iconFontFamily": "lucide",
+                              "fill": "#7D8E7F"
+                            },
+                            {
+                              "type": "text",
+                              "id": "YSS7e",
+                              "name": "ig7t",
+                              "fill": "#8A8F8A",
+                              "content": "Settings",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gYZSf",
+                          "name": "ig8",
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "#FAFAF7",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "5DUki",
+                              "name": "ig8i",
+                              "width": 24,
+                              "height": 24,
+                              "iconFontName": "heart-handshake",
+                              "iconFontFamily": "lucide",
+                              "fill": "#7D8E7F"
+                            },
+                            {
+                              "type": "text",
+                              "id": "vajDv",
+                              "name": "ig8t",
+                              "fill": "#8A8F8A",
+                              "content": "Benefits",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ng53I",
+                          "name": "ig9",
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "#FAFAF7",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "C3CUo",
+                              "name": "ig9i",
+                              "width": 24,
+                              "height": 24,
+                              "iconFontName": "smartphone",
+                              "iconFontFamily": "lucide",
+                              "fill": "#7D8E7F"
+                            },
+                            {
+                              "type": "text",
+                              "id": "qyqrR",
+                              "name": "ig9t",
+                              "fill": "#8A8F8A",
+                              "content": "Hardware",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ECXs2",
+                          "name": "ig10",
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "#FAFAF7",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "6smiB",
+                              "name": "ig10i",
+                              "width": 24,
+                              "height": 24,
+                              "iconFontName": "life-buoy",
+                              "iconFontFamily": "lucide",
+                              "fill": "#7D8E7F"
+                            },
+                            {
+                              "type": "text",
+                              "id": "j5LCe",
+                              "name": "ig10t",
+                              "fill": "#8A8F8A",
+                              "content": "Support",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "7vI26",
+                  "name": "iconRight",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ey7Js",
+                      "name": "radiusSec",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OgJai",
+                          "name": "radLabel",
+                          "fill": "#7D8E7F",
+                          "content": "CORNER RADIUS SYSTEM",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "frame",
+                          "id": "1dTrG",
+                          "name": "radRow",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Q8uiE",
+                              "name": "rad1",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Eh4HS",
+                                  "name": "rad1box",
+                                  "width": 60,
+                                  "height": 60,
+                                  "fill": "#7D8E7F",
+                                  "cornerRadius": 4
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "goDJJ",
+                                  "name": "rad1text",
+                                  "fill": "#2D3131",
+                                  "content": "4px",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "r6yPg",
+                                  "name": "rad1use",
+                                  "fill": "#8A8F8A",
+                                  "content": "Badges",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "sCrRR",
+                              "name": "rad2",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "hfwqT",
+                                  "name": "rad2box",
+                                  "width": 60,
+                                  "height": 60,
+                                  "fill": "#7D8E7F",
+                                  "cornerRadius": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "cRBgH",
+                                  "name": "rad2text",
+                                  "fill": "#2D3131",
+                                  "content": "8px",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "P5Ka6",
+                                  "name": "rad2use",
+                                  "fill": "#8A8F8A",
+                                  "content": "Buttons",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ajrjM",
+                              "name": "rad3",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "tfaWk",
+                                  "name": "rad3box",
+                                  "width": 60,
+                                  "height": 60,
+                                  "fill": "#7D8E7F",
+                                  "cornerRadius": 12
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "WBa3Y",
+                                  "name": "rad3text",
+                                  "fill": "#2D3131",
+                                  "content": "12px",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Lu79a",
+                                  "name": "rad3use",
+                                  "fill": "#8A8F8A",
+                                  "content": "Cards",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "2obSc",
+                              "name": "rad4",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "x8Epk",
+                                  "name": "rad4box",
+                                  "width": 60,
+                                  "height": 60,
+                                  "fill": "#7D8E7F",
+                                  "cornerRadius": 16
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "y8N87",
+                                  "name": "rad4text",
+                                  "fill": "#2D3131",
+                                  "content": "16px",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "eBaaC",
+                                  "name": "rad4use",
+                                  "fill": "#8A8F8A",
+                                  "content": "Containers",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "JbCMA",
+                              "name": "rad5",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "kwSHh",
+                                  "name": "rad5box",
+                                  "width": 60,
+                                  "height": 60,
+                                  "fill": "#7D8E7F",
+                                  "cornerRadius": 100
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "dybYI",
+                                  "name": "rad5text",
+                                  "fill": "#2D3131",
+                                  "content": "Full",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ncHD2",
+                                  "name": "rad5use",
+                                  "fill": "#8A8F8A",
+                                  "content": "Avatars",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BMmaW",
+                      "name": "photoSec",
+                      "width": "fill_container",
+                      "fill": "#FAFAF7",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HOZNc",
+                          "name": "photoLabel",
+                          "fill": "#7D8E7F",
+                          "content": "PHOTOGRAPHY & IMAGERY",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "MNwb8",
+                          "name": "photoDesc",
+                          "fill": "#8A8F8A",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Photography should feel authentic, warm, and optimistic. Feature real business owners in natural work environments with soft, natural lighting.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "4o74y",
+                          "name": "photoRules",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "kdrId",
+                              "name": "pr1",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "NhSiO",
+                                  "name": "pr1d",
+                                  "fill": "#7D8E7F",
+                                  "content": "•",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "1LiXd",
+                                  "name": "pr1t",
+                                  "fill": "#5C6B5E",
+                                  "content": "Natural lighting over studio setups",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "NKUjY",
+                              "name": "pr2",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hIf6S",
+                                  "name": "pr2d",
+                                  "fill": "#7D8E7F",
+                                  "content": "•",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "zNtsh",
+                                  "name": "pr2t",
+                                  "fill": "#5C6B5E",
+                                  "content": "Diverse representation of small business owners",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "cnKTW",
+                              "name": "pr3",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "9fceL",
+                                  "name": "pr3d",
+                                  "fill": "#7D8E7F",
+                                  "content": "•",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "x2DNI",
+                                  "name": "pr3t",
+                                  "fill": "#5C6B5E",
+                                  "content": "Warm color grading that complements our sage palette",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Y4tk8",
+                              "name": "pr4",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "F1RuP",
+                                  "name": "pr4d",
+                                  "fill": "#7D8E7F",
+                                  "content": "•",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "nJtXw",
+                                  "name": "pr4t",
+                                  "fill": "#5C6B5E",
+                                  "content": "Genuine expressions — avoid overly staged corporate imagery",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "a4xF1",
+                              "name": "pr5",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "2SKw6",
+                                  "name": "pr5d",
+                                  "fill": "#7D8E7F",
+                                  "content": "•",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "lrudY",
+                                  "name": "pr5t",
+                                  "fill": "#5C6B5E",
+                                  "content": "Show technology in use, not as the focus",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Ihfl2",
+                      "name": "spacingSec",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8rAtG",
+                          "name": "spLabel",
+                          "fill": "#7D8E7F",
+                          "content": "SPACING SCALE",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "TM47E",
+                          "name": "spDesc",
+                          "fill": "#8A8F8A",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "A consistent 4px base unit creates visual rhythm across all components and layouts.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jlxyY",
+                          "name": "spGrid",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "FyLa1",
+                              "name": "sp1",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Wuvos",
+                                  "name": "sp1label",
+                                  "fill": "#2D3131",
+                                  "textGrowth": "fixed-width",
+                                  "width": 40,
+                                  "content": "4px",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "FNZ2n",
+                                  "name": "sp1bar",
+                                  "width": 16,
+                                  "height": 16,
+                                  "fill": "#A8B5AA",
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "yUCPp",
+                                  "name": "sp1use",
+                                  "fill": "#8A8F8A",
+                                  "content": "Tight — icon gaps, inline elements",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "65Wlo",
+                              "name": "sp2",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ZfBzm",
+                                  "name": "sp2label",
+                                  "fill": "#2D3131",
+                                  "textGrowth": "fixed-width",
+                                  "width": 40,
+                                  "content": "8px",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "GGTlY",
+                                  "name": "sp2bar",
+                                  "width": 32,
+                                  "height": 16,
+                                  "fill": "#A8B5AA",
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "2dYtb",
+                                  "name": "sp2use",
+                                  "fill": "#8A8F8A",
+                                  "content": "Small — form elements, compact lists",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Cmhd9",
+                              "name": "sp3",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Imck9",
+                                  "name": "sp3label",
+                                  "fill": "#2D3131",
+                                  "textGrowth": "fixed-width",
+                                  "width": 40,
+                                  "content": "16px",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "4zllt",
+                                  "name": "sp3bar",
+                                  "width": 64,
+                                  "height": 16,
+                                  "fill": "#8B9A7B",
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "iKxnm",
+                                  "name": "sp3use",
+                                  "fill": "#8A8F8A",
+                                  "content": "Default — component spacing",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "1f6M8",
+                              "name": "sp4",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "mMO2u",
+                                  "name": "sp4label",
+                                  "fill": "#2D3131",
+                                  "textGrowth": "fixed-width",
+                                  "width": 40,
+                                  "content": "24px",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Nv2S7",
+                                  "name": "sp4bar",
+                                  "width": 96,
+                                  "height": 16,
+                                  "fill": "#7D8E7F",
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "JuqEO",
+                                  "name": "sp4use",
+                                  "fill": "#8A8F8A",
+                                  "content": "Medium — section padding",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "jVBq5",
+                              "name": "sp5",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "65Jli",
+                                  "name": "sp5label",
+                                  "fill": "#2D3131",
+                                  "textGrowth": "fixed-width",
+                                  "width": 40,
+                                  "content": "48px",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "0IbCD",
+                                  "name": "sp5bar",
+                                  "width": 192,
+                                  "height": 16,
+                                  "fill": "#5C6B5E",
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "KfnKf",
+                                  "name": "sp5use",
+                                  "fill": "#8A8F8A",
+                                  "content": "Large — section gaps",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qmb6r",
+          "name": "Footer",
+          "width": "fill_container",
+          "height": 200,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 160,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#5C6B5E",
+                "position": 0
+              },
+              {
+                "color": "#7D8E7F",
+                "position": 0.5
+              },
+              {
+                "color": "#8B9A7B",
+                "position": 1
+              }
+            ]
+          },
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            48,
+            80
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Wk21c",
+              "name": "Footer Icon v2",
+              "width": 44,
+              "height": 44,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 145,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#4F6050",
+                    "position": 0
+                  },
+                  {
+                    "color": "#6E806F",
+                    "position": 0.4
+                  },
+                  {
+                    "color": "#8B9A7B",
+                    "position": 0.85
+                  },
+                  {
+                    "color": "#A3B095",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 10,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "HcwtJ",
+                  "x": 13,
+                  "y": 14,
+                  "name": "Card Back",
+                  "opacity": 0.4,
+                  "rotation": 8,
+                  "fill": "#FFFFFF",
+                  "width": 21,
+                  "height": 14
+                },
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "yYnnj",
+                  "x": 9,
+                  "y": 18,
+                  "name": "Card Front",
+                  "rotation": -3.0000000000000004,
+                  "fill": "#FFFFFF",
+                  "width": 21,
+                  "height": 14
+                },
+                {
+                  "type": "frame",
+                  "id": "4vGT9",
+                  "x": 11,
+                  "y": 25,
+                  "name": "Gold Line",
+                  "rotation": -3.0000000000000004,
+                  "width": 8,
+                  "height": 1,
+                  "fill": "$brand-accent-warm",
+                  "cornerRadius": 1
+                },
+                {
+                  "type": "ellipse",
+                  "id": "JoZso",
+                  "x": 28,
+                  "y": 14,
+                  "name": "Dot",
+                  "fill": "$brand-accent-warm",
+                  "width": 3,
+                  "height": 3
+                },
+                {
+                  "type": "frame",
+                  "id": "TRMCu",
+                  "x": 11,
+                  "y": 27,
+                  "name": "Content Line",
+                  "opacity": 0.7,
+                  "rotation": -3.0000000000000004,
+                  "width": 5,
+                  "height": 1,
+                  "fill": "$brand-sage-light",
+                  "cornerRadius": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "fGKio",
+              "name": "footerText",
+              "fill": "#FFFFFFCC",
+              "content": "Impeccabyte, LLC",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "500",
+              "letterSpacing": 1
+            },
+            {
+              "type": "frame",
+              "id": "zyDfj",
+              "name": "footerLine",
+              "width": 40,
+              "height": 1,
+              "fill": "#FFFFFF33"
+            },
+            {
+              "type": "text",
+              "id": "TQg6T",
+              "name": "footerCopy",
+              "fill": "#FFFFFF88",
+              "content": "From Launched to Loved  ·  Brand Guidelines v1.0  ·  2026",
+              "fontFamily": "Inter",
+              "fontSize": 12
+            },
+            {
+              "type": "text",
+              "id": "8EYl7",
+              "name": "footerConf",
+              "fill": "#FFFFFF55",
+              "content": "Confidential  ·  For internal and authorized partner use only",
+              "fontFamily": "Inter",
+              "fontSize": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "5daor",
+      "x": 796,
+      "y": 0,
+      "name": "Icon Mark",
+      "width": 400,
+      "height": 400,
+      "fill": "$brand-bg-light",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "faNiE",
+          "x": 60,
+          "y": 60,
+          "name": "Icon BG",
+          "width": 280,
+          "height": 280,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 145,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#4F6050",
+                "position": 0
+              },
+              {
+                "color": "#6E806F",
+                "position": 0.4
+              },
+              {
+                "color": "#8B9A7B",
+                "position": 0.85
+              },
+              {
+                "color": "#A3B095",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 64,
+          "layout": "none",
+          "children": [
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "x751e",
+              "x": 84,
+              "y": 86,
+              "name": "Card Back",
+              "opacity": 0.4,
+              "rotation": 8,
+              "fill": "#FFFFFF",
+              "width": 136,
+              "height": 92
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 14,
+              "id": "eQOPo",
+              "x": 54,
+              "y": 114,
+              "name": "Card Front",
+              "rotation": -3.0000000000000004,
+              "fill": "#FFFFFF",
+              "width": 136,
+              "height": 92
+            },
+            {
+              "type": "frame",
+              "id": "ZJ2aR",
+              "x": 68,
+              "y": 162,
+              "name": "Accent Line",
+              "rotation": -3.0000000000000004,
+              "width": 50,
+              "height": 5,
+              "fill": "$brand-accent-warm",
+              "cornerRadius": 3
+            },
+            {
+              "type": "ellipse",
+              "id": "Lb4KX",
+              "x": 178,
+              "y": 88,
+              "name": "Spark Dot",
+              "fill": "$brand-accent-warm",
+              "width": 18,
+              "height": 18
+            },
+            {
+              "type": "frame",
+              "id": "kzu23",
+              "x": 70,
+              "y": 174,
+              "name": "Content Line",
+              "opacity": 0.7,
+              "rotation": -3.0000000000000004,
+              "width": 32,
+              "height": 5,
+              "fill": "$brand-sage-light",
+              "cornerRadius": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "fmT0i",
+      "x": 1276,
+      "y": 0,
+      "name": "Wordmark",
+      "width": 760,
+      "height": 280,
+      "fill": "$brand-bg-light",
+      "layout": "vertical",
+      "gap": 16,
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "DKihS",
+          "name": "wmName",
+          "fill": "$brand-sage-dark",
+          "content": "impeccabyte",
+          "fontFamily": "Nunito",
+          "fontSize": 48,
+          "fontWeight": "700",
+          "letterSpacing": -0.5
+        },
+        {
+          "type": "text",
+          "id": "tu7mc",
+          "name": "wmTagline",
+          "fill": "$brand-text-muted",
+          "content": "FROM LAUNCHED TO LOVED",
+          "fontFamily": "Inter",
+          "fontSize": 11,
+          "fontWeight": "500",
+          "letterSpacing": 4
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "YefOx",
+      "x": 1276,
+      "y": 360,
+      "name": "Combined Lockup",
+      "width": 700,
+      "height": 180,
+      "fill": "$brand-bg-light",
+      "gap": 20,
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "rhtMK",
+          "name": "Lockup Icon",
+          "width": 56,
+          "height": 56,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 145,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#4F6050",
+                "position": 0
+              },
+              {
+                "color": "#6E806F",
+                "position": 0.4
+              },
+              {
+                "color": "#8B9A7B",
+                "position": 0.85
+              },
+              {
+                "color": "#A3B095",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 13,
+          "layout": "none",
+          "children": [
+            {
+              "type": "rectangle",
+              "cornerRadius": 3,
+              "id": "KMMx9",
+              "x": 17,
+              "y": 17,
+              "name": "Card Back",
+              "opacity": 0.4,
+              "rotation": 8,
+              "fill": "#FFFFFF",
+              "width": 27,
+              "height": 18
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 3,
+              "id": "H0UDm",
+              "x": 11,
+              "y": 23,
+              "name": "Card Front",
+              "rotation": -3.0000000000000004,
+              "fill": "#FFFFFF",
+              "width": 27,
+              "height": 18
+            },
+            {
+              "type": "frame",
+              "id": "IfAhK",
+              "x": 14,
+              "y": 32,
+              "name": "Gold Line",
+              "rotation": -3.0000000000000004,
+              "width": 10,
+              "height": 1,
+              "fill": "$brand-accent-warm",
+              "cornerRadius": 1
+            },
+            {
+              "type": "ellipse",
+              "id": "dhkkF",
+              "x": 36,
+              "y": 18,
+              "name": "Dot",
+              "fill": "$brand-accent-warm",
+              "width": 4,
+              "height": 4
+            },
+            {
+              "type": "frame",
+              "id": "3rbYq",
+              "x": 14,
+              "y": 35,
+              "name": "Content Line",
+              "opacity": 0.7,
+              "rotation": -3.0000000000000004,
+              "width": 6,
+              "height": 1,
+              "fill": "$brand-sage-light",
+              "cornerRadius": 1
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "83Oux",
+          "name": "Lockup Text",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "kj5JX",
+              "name": "luName",
+              "fill": "$brand-sage-dark",
+              "content": "impeccabyte",
+              "fontFamily": "Nunito",
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -0.3
+            },
+            {
+              "type": "text",
+              "id": "ljUFs",
+              "name": "luTag",
+              "fill": "$brand-text-muted",
+              "content": "FROM LAUNCHED TO LOVED",
+              "fontFamily": "Inter",
+              "fontSize": 7,
+              "fontWeight": "500",
+              "letterSpacing": 2.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "brand-accent-green": {
+      "type": "color",
+      "value": "#4A7C59"
+    },
+    "brand-accent-warm": {
+      "type": "color",
+      "value": "#C4A882"
+    },
+    "brand-bg-light": {
+      "type": "color",
+      "value": "#FAFAF7"
+    },
+    "brand-border": {
+      "type": "color",
+      "value": "#DDD8D0"
+    },
+    "brand-charcoal": {
+      "type": "color",
+      "value": "#2D3131"
+    },
+    "brand-cream": {
+      "type": "color",
+      "value": "#F5F2ED"
+    },
+    "brand-olive": {
+      "type": "color",
+      "value": "#8B9A7B"
+    },
+    "brand-sage": {
+      "type": "color",
+      "value": "#7D8E7F"
+    },
+    "brand-sage-dark": {
+      "type": "color",
+      "value": "#5C6B5E"
+    },
+    "brand-sage-light": {
+      "type": "color",
+      "value": "#A8B5AA"
+    },
+    "brand-text-muted": {
+      "type": "color",
+      "value": "#8A8F8A"
+    },
+    "brand-text-primary": {
+      "type": "color",
+      "value": "#2D3131"
+    },
+    "brand-text-secondary": {
+      "type": "color",
+      "value": "#5C6B5E"
+    },
+    "brand-warm-gray": {
+      "type": "color",
+      "value": "#B8A99A"
+    },
+    "brand-white": {
+      "type": "color",
+      "value": "#FFFFFF"
+    }
+  }
+}
